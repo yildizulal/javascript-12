@@ -1,0 +1,82 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    padding-top: 3rem;
+    position: relative;
+}
+
+
+.mainContainer {
+    padding: 2rem;
+    max-width: 500px;
+    margin-inline: auto;
+    background: #f2f1e7;
+    border-radius: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    row-gap: .5rem;
+}
+
+.mainContainer h1 {
+    font-size: 1.75rem;
+    color: #2e2323;
+    text-transform: capitalize;
+}
+
+button {
+    padding: 1rem 2rem;
+    background: #021e4b;
+    border: none;
+    color: white;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    padding-left: 1rem;
+}
+
+.videoContainer {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: black;
+}
+
+video {
+    position: absolute;
+    width: 500px;
+    height: 600px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.videoContainer i {
+    position: absolute;
+    right: 2rem;
+    top: 2rem;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.active {
+    visibility: hidden;
+}
